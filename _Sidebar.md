@@ -1,6 +1,6 @@
 # Reports
 
- [1st](https://github.com/laurieKell/xval/manuscripts/report1.Rmd)
+ [Tokyo](https://github.com/laurieKell/xval/manuscripts/report1.Pdf)
 
 # Tasks
 
