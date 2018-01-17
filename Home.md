@@ -35,6 +35,6 @@ The  main activities are to propose, implement and run the validation procedure,
 
 This requires three main tasks
 
-+ Develop the cross-validation procedure
-+ Implement the code and run the procedure; 
-+ Synthesis results.
++ [Develop the cross-validation procedure](https://github.com/laurieKell/xval/wiki/Procedure)
++ [Implement the code and run the procedure](https://github.com/laurieKell/xval/wiki/Running)
++ [Synthesis results](https://github.com/laurieKell/xval/wiki/ProcedureSynthesis)
