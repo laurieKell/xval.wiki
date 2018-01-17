@@ -1,10 +1,10 @@
 # Tasks
 
-1: [Procedure](https://github.com/laurieKell/xval/wiki/procedure)
+1: [Procedure](https://github.com/laurieKell/xval/wiki/Procedure)
 
-2: [Running](https://github.com/laurieKell/xval/wiki/run)
+2: [Running](https://github.com/laurieKell/xval/wiki/running)
 
-3: [Synthesis](https://github.com/laurieKell/xval/wiki/synthesis)
+3: [Synthesis](https://github.com/laurieKell/xval/wiki/Synthesis)
 
 # Data 
 
