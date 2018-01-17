@@ -1,10 +1,10 @@
 # Tasks
 
-1: [Develop the cross-validation procedure](https://github.com/laurieKell/xval/wiki/procedure)
+1: [Procedure](https://github.com/laurieKell/xval/wiki/procedure)
 
-2: [Implement the code and run the procedure](https://github.com/laurieKell/xval/wiki/run)
+2: [Running](https://github.com/laurieKell/xval/wiki/run)
 
-3: [Synthesis results](https://github.com/laurieKell/xval/wiki/synthesis)
+3: [Synthesis](https://github.com/laurieKell/xval/wiki/synthesis)
 
 # Data 
 
