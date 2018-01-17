@@ -8,13 +8,13 @@
 
 # Data 
 
-[Biological](https://github.com/laurieKell/xval/wiki/data)
+[Data](https://github.com/laurieKell/xval/wiki/data)
 
 # Methods 
 
-[FLR](http://www.flr-project.org)
+[R Code](http://www.flr-project.org)
 
-[vignettes](https://github.com/laurieKell/xval/wiki/vignettes)
+[Vignettes](https://github.com/laurieKell/xval/wiki/vignettes)
 
 # Achievements
 
