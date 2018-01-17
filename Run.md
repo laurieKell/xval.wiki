@@ -6,7 +6,7 @@ The procedure will be implemented and run for a range of models and scenarios us
 
 # Activities
 
-Use the github repository to 
+Use the github repository to implement, share and run code
 
 # Outputs
 
