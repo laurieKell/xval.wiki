@@ -1,4 +1,4 @@
-# AN OBJECTIVE PROCEDURE FOR THE VALIDATION OF OPERATING MODELS CONDITIONED ON STOCK ASSESSMENT DATASETS
+# An Objective Procedure for the Validation of Operating Models Conditioned on Stock Assessment Datasets
 
 ## Goal
 
