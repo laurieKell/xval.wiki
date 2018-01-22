@@ -27,7 +27,8 @@ Task are to
 + Specification of scenarios
 + Code repository
 + Wiki documenting activities
-+ Paper for scientific committees of tRFMOs summarising the approach
++ Report for scientific committees of tRFMOs summarising the approach
++ Draft outline for peer review paper.
 
 # Outcome
 
