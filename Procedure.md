@@ -1,4 +1,4 @@
-Propose a procedure for conducting cross-validation to allow the comparison of different stock assessment models, scenarios and datasets, including Operating Models conditioned on stock assessment datasets.
+Propose and implement a procedure for conducting cross-validation to allow the comparison of different stock assessment models, scenarios and datasets, including Operating Models conditioned on stock assessment datasets.
 
 # Workplan
 
@@ -12,8 +12,14 @@ Propose a procedure for conducting cross-validation to allow the comparison of d
 
 # Activities
 
-The datasets and model code will be collated and web based tools setup to allow collaboration across the tRFMOs. 
-A wiki will be created to document the work the and a code repository established using github.
+Task are to
+
++ Collate the datasets, summarise the observations, agree and run a base case and then summarise the model outputs.
++ Agree the cross-validation procedure
++ Develop model code
++ Make work available via the web to allow collaboration across the tRFMOs
+    + Wiki to document the work; and 
+    + a code repository established using github.
 
 # Outputs
 
