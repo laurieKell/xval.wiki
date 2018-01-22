@@ -4,7 +4,7 @@ Propose and implement a procedure for conducting cross-validation to allow the c
 
 + The case study is based on East Atlantic and Mediterranean bluefin tuna (ABFTE) using the dataset from the 2017 stock assessment. 
 
-+ Initially the procedure will be set up for and Virtual Population Analysis (VPA) and the Stock Synthesis integrated stock assessment (SS) models, the analysis will then be extended to other assessment models, e.g. biomass based and state space models. 
++ Initially the procedure will be set up for Virtual Population Analysis (VPA) and the Stock Synthesis integrated stock assessment (SS) models, the analysis will then be extended to other assessment models, e.g. biomass based and state space models. 
 
 + A base case will be set up for both VPA and SS and then a range of alternative scenarios will be proposed and implemented. These will be based on i) choice of data, ii) values of fixed parameters, and iii) model structure.
 
@@ -20,6 +20,7 @@ Task are to
 + Make work available via the web to allow collaboration across the tRFMOs
     + Wiki to document the work; and 
     + a code repository established using github.
++ Agree intersessional work plan for running analysis
 
 # Outputs
 
