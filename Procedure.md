@@ -1,8 +1,14 @@
-Propose a procedure for conducting validation of different stock assessment models and scenarios, including operating models conditioned on stock assessment datasets.
+Propose a procedure for conducting cross-validation to allow the comparison of different stock assessment models, scenarios and datasets, including Operating Models conditioned on stock assessment datasets.
 
 # Workplan
 
-The work for this task will be conducted at the first meeting where the models and the scenarios based on alternative model structures, datasets and assumptions will be agreed.
++ The case study will be based on East Atlantic and Mediterranean bluefin tuna (ABFTE) using the dataset from the 2017 stock assessment. 
+
++ Initially the procedure will be set up for and Virtual Population Analysis (VPA) and the Stock Synthesis integrated stock assessment (SS) models, the analysis will then be extended to other assessment models, e.g. biomass based and state space models. 
+
++ A base case will be set up for both VPA and SS and then a range of alternative scenarios will be proposed and implemented. These will be based on i) choice of data, ii) values of fixed parameters, and iii) model structure.
+
++ A cross-validation procedure will then be implemented in R code that can be run for all scenarios and used to validate them.
 
 # Activities
 
