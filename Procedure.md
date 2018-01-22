@@ -1,4 +1,4 @@
-Propose and implement a procedure for conducting cross-validation to allow the comparison of different stock assessment models, scenarios and datasets, including Operating Models conditioned on stock assessment datasets.
+Propose and implement a procedure for conducting cross-validation to allow the comparison of different stock assessment models, datasets, and scenarios, including Operating Models conditioned on stock assessment datasets.
 
 # Workplan
 
