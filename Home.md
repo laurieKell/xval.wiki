@@ -11,5 +11,5 @@ There are four areas of work that will lead to papers for the tRFMO scientific c
 
 + Review.
 + Optimal Grid Design in Operating Models: Work Smarter, Not Harder.
-+ Cross-validation I: An Objective Procedure for the Validation of Operating Models Conditioned on Stock Assessment Datasets
++ [Cross-validation I:](xval1) An Objective Procedure for the Validation of Operating Models Conditioned on Stock Assessment Datasets
 + Cross-validation II: Simulation
