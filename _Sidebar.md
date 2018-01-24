@@ -4,11 +4,13 @@
 
 # Papers
 
-1: [Procedure](https://github.com/laurieKell/xval/wiki/Procedure)
+1: [Review](https://github.com/laurieKell/xval/wiki/Procedure)
 
-2: [Running](https://github.com/laurieKell/xval/wiki/running)
+2: [Grids](https://github.com/laurieKell/xval/wiki/running)
 
-3: [Synthesis](https://github.com/laurieKell/xval/wiki/Synthesis)
+3: [Cross-validation: Case Study](https://github.com/laurieKell/xval/wiki/Synthesis)
+
+3: [Cross-validation: Simulation](https://github.com/laurieKell/xval/wiki/Synthesis)
 
 # Data 
 
