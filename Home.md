@@ -1,4 +1,4 @@
-![](commons.png)
+![](commons.png) ![](fao.png)
 
 # An Objective Procedure for the Validation of Operating Models Conditioned on Stock Assessment Datasets
 ## Goal
