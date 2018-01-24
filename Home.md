@@ -10,6 +10,6 @@ are reviewed and procedures for proposing, validating, accepting and weighting O
 There are four areas of work that will lead to papers for the tRFMO scientific committees and peer review papers, namely
 
 + [Review](Review)
-+ [Optimal Grid](OptimalGrid) Design in Operating Models: Work Smarter, Not Harder.
-+ [Cross-validation I:](Cross-validation I: Case Study) An Objective Procedure for the Validation of Operating Models Conditioned on Stock Assessment Datasets
-+ [Cross-validation II:](Cross-validation II: Simulation) Simulation
++ [Optimal Grid](Grid) Design in Operating Models: Work Smarter, Not Harder.
++ [Cross-validation I:](CaseStudy) An Objective Procedure for the Validation of Operating Models Conditioned on Stock Assessment Datasets
++ [Cross-validation II:](Simulation) Simulation
