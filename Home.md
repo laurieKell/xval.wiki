@@ -4,8 +4,7 @@
 
 # Conditioning Operating Models
 
-The tuna RFMOs are increasingly using Management Strategy Evaluation to develop robust management advice.
-
+The tuna RFMOs are increasingly using Management Strategy Evaluation to develop robust management advice. This requires the conditioning of Operating Models that simulate resource dynamics and monitoring data.
 
 # An Objective Procedure for the Validation of Operating Models Conditioned on Stock Assessment Datasets
 ## Goal
