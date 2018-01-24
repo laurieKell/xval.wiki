@@ -1,5 +1,7 @@
 # An Objective Procedure for the Validation of Operating Models Conditioned on Stock Assessment Datasets
 
+![](commons.png) ![](fao.png) ![](gef.png) ![](noaa.png)
+
 ## Goal
 
 The goal is to develop an objective transparent method for the validation of Operating Models (OMs) conditioned on stock assessment datasets
