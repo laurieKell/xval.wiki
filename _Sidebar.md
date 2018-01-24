@@ -2,7 +2,7 @@
 
  [Tokyo](https://github.com/laurieKell/xval/blob/master/manuscripts/report1.pdf)
 
-# Tasks
+# Papers
 
 1: [Procedure](https://github.com/laurieKell/xval/wiki/Procedure)
 
