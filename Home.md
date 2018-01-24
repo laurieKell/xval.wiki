@@ -1,9 +1,9 @@
 # An Objective Procedure for the Validation of Operating Models Conditioned on Stock Assessment Datasets
 
-![](commons.png) 
 ![](fao.png) 
 ![](gef.png) 
 ![](noaa.png)
+
 
 ## Goal
 
