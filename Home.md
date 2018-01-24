@@ -1,8 +1,11 @@
 # An Objective Procedure for the Validation of Operating Models Conditioned on Stock Assessment Datasets
 
 ![](fao.png) 
+
 ![](gef.png) 
+
 ![](noaa.png)
+
 ![](commons.png)
 
 <div id="bg">
