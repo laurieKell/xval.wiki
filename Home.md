@@ -2,6 +2,11 @@
 
 ![](fao.png)
 
+# Conditioning Operating Models
+
+The tuna RFMOs are increasingly using Management Strategy Evaluation to develop robust management advice.
+
+
 # An Objective Procedure for the Validation of Operating Models Conditioned on Stock Assessment Datasets
 ## Goal
 
