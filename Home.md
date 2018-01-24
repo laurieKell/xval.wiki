@@ -5,6 +5,9 @@
 ![](noaa.png)
 ![](commons.png)
 
+<div id="bg">
+  <img src="commons.png" alt="">
+</div>  
 
 ## Goal
 
