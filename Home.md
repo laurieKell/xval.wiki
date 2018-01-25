@@ -1,7 +1,4 @@
-![](commons.png) 
-
-![](fao.png)![](https://www.google.sc/search?q=FAO+logo&tbm=isch&source=iu&ictx=1&fir=IGl9we88_YNOFM%253A%252CfQDMvo5nr2CRuM%252C_&usg=__NQD38gAj1lF6F16J7HOinWoLEjY%3D&sa=X&ved=0ahUKEwid8MiOlvLYAhVBGJQKHdUnCmgQ9QEIOTAD#imgrc=IGl9we88_YNOFM:)
-
+![](commons.png)  ![](fao.png)
 # Conditioning Operating Models
 
 The tuna Regional Fisheries Management Organisations (tRFMOs) are increasingly using Management Strategy Evaluation to develop robust management advice. This requires the conditioning of Operating Models that simulate resource dynamics and monitoring data. In this project the various approaches adopted by the tRFMOs
