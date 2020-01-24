@@ -27,3 +27,19 @@ Perform runs tests for model and prediction residuals and calculate the Mean Abs
 The paper aims at evaluating performance by Xval approaches (e.g. JK and HC) for selecting stock assessment models with different data and complexity through simulation. The rationale is that these approaches can be used for situations where  standard model selection criteria cannot be applied. Age-structured models conditioned on XXXX data were used for generating simulation data to fit several stock assessment models such as surplus production models, delay-difference models, statistical catch-at-age models (and stock synthesis models). The models were then compared by Jack-knifed or hindcasted metrics against observed abundance indices, mean weight of catch etc. Simulation results showed that the Xval approaches work well for enhancing contrast in fitting and predictability among stock assessment models. Results can be used for conditioning and screening of operating models used in the management strategy evaluation.
 
 ## [Observation Error Model Conditioning](albn) 
+
+## [Hindcasting Case Study]()
+
+An extended example comparing case studies using different assessment methods, i.e. SS, Jabba-select and SPiCT.
+
+We look at 4 different procedures i.e.
+
+1 Retrospective analysis for model outputs
+2 Hindcast for observations, peeling back 1 year at a time for all time series
+3 Hindcast for observations where we peel back each index at a time
+4 Jackknife to estimate bias and prediction residuals
+
+Each procedure has a different benefit i.e
+
+Retrospectiv analysis is in general use and is therefore a good introduction to hindcasting. We then show the benefits of model free hindcasting, which allows the identification of alternative model structures and data conflicts, whilst the jackknife helps to identify over fitting and bias.
+
