@@ -13,7 +13,7 @@ The range of OM’s examined across tRFMOs were primarily based on the assessmen
 
 MSE's often use assessment models with complex structural uncertainty designs examining multi-way interactions. The paper examines different approaches to evaluate multi-way interactions and optimize grid design to capture the uncertainty in the system being modeled. The objective is not to make a perfect assessment model, but rather to capture the true dynamics of the system that encapsulates the underlying uncertainty so a reference set along with a robustness set of models could be examined to optimize a control rule that could be empirical or model based in nature.
 
-## [Cross-validation I:](CaseStudy) An Objective Procedure for the Validation of Operating Models Conditioned on Stock Assessment Datasets
+## [Cross-validation I:](CaseStudy) Validation of Stock Assessment Models and Operating Models Conditioned on Stock Assessment Datasets
 
 The provision of fisheries management advice requires fitting a model to data to assess stock status, predicting  the response of the stock to management, and checking that predictions are consistent with reality. The accuracy and precision of predictions depend on the quality of the model, the information in the data and the prediction horizon (i.e. how far ahead we wish to predict). Often small tweaks to the input data or assumptions, however, can result in substantial differences to advice (Collete, 2017). 
 
