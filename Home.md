@@ -15,24 +15,9 @@ MSE's often use assessment models with complex structural uncertainty designs ex
 
 ## [Cross-validation I:](CaseStudy) An Objective Procedure for the Validation of Operating Models Conditioned on Stock Assessment Datasets
 
-The provision of fisheries management advice requires fitting a model to data to assess stock status, the prediction of the response of the stock to management, and checking that predictions are consistent with reality. The accuracy and precision of the prediction depend on the quality the model, the information in the data and the prediction horizon (i.e. how far ahead we wish to predict). Often small tweaks to the input data or assumptions can result in substantial differences to advice. The aim of this study therefore is to develop a procedure for the validation of stock assessment model scenarios comprising alternative model structures and datasets. Where validation examines if a model family should be modified or extended, and is complementary to model selection and hypothesis testing. Model selection searches for the most suitable model within a family, whilst hypothesis testing examines if the model structure can be reduced. We do this for a case study based on Indian Ocean Albacore for SS, Jabba and Jabba-select assessment models.
+The provision of fisheries management advice requires fitting a model to data to assess stock status, the prediction of the response of the stock to management, and checking that predictions are consistent with reality. The accuracy and precision of the prediction depend on the quality the model, the information in the data and the prediction horizon (i.e. how far ahead we wish to predict). Often small tweaks to the input data or assumptions can result in substantial differences to advice. The aim of this study therefore is to develop a procedure for the validation of stock assessment model scenarios comprising alternative model structures and datasets. Where validation examines if a model family should be modified or extended, and is complementary to model selection and hypothesis testing. Model selection searches for the most suitable model within a family, whilst hypothesis testing examines if the model structure can be reduced. 
 
-Perform runs tests for model and prediction residuals and calculate the Mean Absolute Scaled Error (MASE) for  indices of abudance. If MASE >1 then a random walk is a better predictor than the model, while if the model residuals pass the runs test but the prediction residuals fail then the model is over fitted.
-
-
-  
-
-
-## [Cross-validation II:](Simulation) Simulation
-The paper aims at evaluating performance by Xval approaches (e.g. JK and HC) for selecting stock assessment models with different data and complexity through simulation. The rationale is that these approaches can be used for situations where  standard model selection criteria cannot be applied. Age-structured models conditioned on XXXX data were used for generating simulation data to fit several stock assessment models such as surplus production models, delay-difference models, statistical catch-at-age models (and stock synthesis models). The models were then compared by Jack-knifed or hindcasted metrics against observed abundance indices, mean weight of catch etc. Simulation results showed that the Xval approaches work well for enhancing contrast in fitting and predictability among stock assessment models. Results can be used for conditioning and screening of operating models used in the management strategy evaluation.
-
-## [Observation Error Model Conditioning](albn) 
-
-## [Hindcasting Case Study]()
-
-An extended example comparing case studies using different assessment methods, i.e. SS, Jabba-select and SPiCT.
-
-We look at 4 different procedures i.e.
+We do this for a number of case studies using different assessment methods, i.e. SS, Jabba-select and SPiCT, and compare 4 different procedures i.e.
 
 1 Retrospective analysis for model outputs
 2 Hindcast for observations, peeling back 1 year at a time for all time series
@@ -41,5 +26,13 @@ We look at 4 different procedures i.e.
 
 Each procedure has a different benefit i.e
 
-Retrospectiv analysis is in general use and is therefore a good introduction to hindcasting. We then show the benefits of model free hindcasting, which allows the identification of alternative model structures and data conflicts, whilst the jackknife helps to identify over fitting and bias.
+Retrospective analysis is in general use and is therefore a good introduction to hindcasting. We then show the benefits of model free hindcasting, which allows the identification of alternative model structures and data conflicts, whilst the jackknife helps to identify over fitting and bias.
+
+The main diagnostics are runs tests for model and prediction residuals and the Mean Absolute Scaled Error (MASE) . If MASE >1 then a random walk is a better predictor than the model, while if the model residuals pass the runs test but the prediction residuals fail then the model is over fitted.
+ 
+## [Cross-validation II:](Simulation) Simulation
+
+The paper aims at evaluating performance by Xval approaches (e.g. JK and HC) for selecting stock assessment models with different data and complexity through simulation. The rationale is that these approaches can be used for situations where  standard model selection criteria cannot be applied. Age-structured models conditioned on XXXX data were used for generating simulation data to fit several stock assessment models such as surplus production models, delay-difference models, statistical catch-at-age models (and stock synthesis models). The models were then compared by Jack-knifed or hindcasted metrics against observed abundance indices, mean weight of catch etc. Simulation results showed that the Xval approaches work well for enhancing contrast in fitting and predictability among stock assessment models. Results can be used for conditioning and screening of operating models used in the management strategy evaluation.
+
+## [Observation Error Model Conditioning](albn) 
 
