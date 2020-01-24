@@ -15,20 +15,22 @@ MSE's often use assessment models with complex structural uncertainty designs ex
 
 ## [Cross-validation I:](CaseStudy) An Objective Procedure for the Validation of Operating Models Conditioned on Stock Assessment Datasets
 
-The provision of fisheries management advice requires fitting a model to data to assess stock status, predicting  the response of the stock to management, and checking that predictions are consistent with reality, i.e.  validation of models used. For models to be valid they must satisfy four prerequisites (Hodge, et al., 1992), the situation must be observable and measurable, exhibit constancy of structure in time, exhibit constancy across variations in conditions not specified in the model and it must be possible to collect ample data. Validation examines if a model family should be modified or extended, and is complementary to model selection and hypothesis testing. Model selection searches for the most suitable model within a family, whilst hypothesis testing examines if the model structure can be reduced. 
+The provision of fisheries management advice requires fitting a model to data to assess stock status, predicting  the response of the stock to management, and checking that predictions are consistent with reality. The accuracy and precision of predictions depend on the quality of the model, the information in the data and the prediction horizon (i.e. how far ahead we wish to predict). Often small tweaks to the input data or assumptions, however, can result in substantial differences to advice (Collete, 2017). 
 
-The accuracy and precision of the prediction depend on the quality the model, the information in the data and the prediction horizon (i.e. how far ahead we wish to predict). Often small tweaks to the input data or assumptions can result in substantial differences to advice. The aim of this study therefore is to develop a procedure for the validation of stock assessment model scenarios comprising alternative model structures and datasets. We do this for a number of case studies using different assessment methods, i.e. SS, Jabba-select and SPiCT, and compare 4 different procedures i.e.
+For models to be valid they must satisfy four prerequisites (Hodge, et al., 1992), the situation must be observable and measurable, exhibit constancy of structure in time, exhibit constancy across variations in conditions not specified in the model and it must be possible to collect ample data. Validation therefore examines if a model should be modified or extended, and is complementary to model selection and hypothesis testing. Model selection searches for the most suitable model within a family, whilst hypothesis testing examines if the model structure can be reduced. 
+
+The aim of this study therefore is to develop a procedure for the validation of stock assessment model scenarios comprising alternative model structures and datasets. We do this for a number of case studies using contrasting assessment methods, i.e. SS, Jabba-select and SPiCT, and for four different procedures i.e.
 
   + Retrospective analysis for model outputs
   + Hindcast for observations, peeling back 1 year at a time for all time series
   + Hindcast for observations where we peel back each index at a time
   + Jackknife to estimate bias and prediction residuals
 
-Each procedure has a different benefit i.e
-
 Retrospective analysis is in general use and is therefore a good introduction to hindcasting. We then show the benefits of model free hindcasting, which allows the identification of alternative model structures and data conflicts, whilst the jackknife helps to identify over fitting and bias.
 
 The main diagnostics are runs tests for model and prediction residuals and the Mean Absolute Scaled Error (MASE) . If MASE >1 then a random walk is a better predictor than the model, while if the model residuals pass the runs test but the prediction residuals fail then the model is over fitted.
+
+Collette, B. B. (2017). Bluefin tuna science remains vague. Science.
 
 James S. Hodges and James A. Dewar. 1992. Is it you or your model talking? A framework for Model Validation. (1992).
  
