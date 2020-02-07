@@ -19,11 +19,11 @@ The provision of fisheries management advice requires fitting a model to data to
 
 For models to be valid they must satisfy four prerequisites (Hodge, et al., 1992), the situation must be observable and measurable, exhibit constancy of structure in time, exhibit constancy across variations in conditions not specified in the model and it must be possible to collect ample data. Validation therefore examines if a model should be modified or extended, and is complementary to model selection and hypothesis testing. Model selection searches for the most suitable model within a family, whilst hypothesis testing examines if the model structure can be reduced. 
 
-The aim of this study therefore is to develop a procedure for the validation of stock assessment model scenarios comprising alternative model structures and datasets. We do this for a number of case studies using contrasting assessment methods, i.e. SS, Jabba-select and SPiCT, and for four different procedures i.e.
+The aim of this study therefore is to develop a validation procedures for stock assessment model and scenarios that comprise alternative model structures and datasets. We do this for case studies based on tropical tuna for contrasting assessment methods, i.e. SS, SS-ASPM, Jabba-select and Jabba. Four different procedures were ran i.e.
 
   + Retrospective analysis for model outputs
   + Hindcast for observations, peeling back 1 year at a time for all time series
-  + Hindcast for observations where we peel back each index at a time
+  + Hindcast for observations peeling back a single index at a time
   + Jackknife to estimate bias and prediction residuals
 
 Retrospective analysis is in general use and is therefore a good introduction to hindcasting. We then show the benefits of model free hindcasting, which allows the identification of alternative model structures and data conflicts, whilst the jackknife helps to identify over fitting and bias.
