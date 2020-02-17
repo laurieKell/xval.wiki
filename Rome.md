@@ -19,7 +19,7 @@ set up simulation and compare results from simulated data with ASPM and SAM; see
 
 has set up Alb grid and production fn or process error driven; Iago to randomly assess a set of runs that can be attributed to process errro driven or prod function driven, and see wht Control rule works. In general process error driven OMS would work better with an emperical rule and production fn driven by broken stock model rule; writeup by June/July 2020 (for TCMP in IOTC).
 
-# Skype calls every 2 weeks to discuss progress:
+### Skype calls every 2 weeks to discuss progress:
 
 + Feb 27th, call 1
 + Mar 12th call 2
