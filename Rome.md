@@ -1,7 +1,8 @@
-In order to get things completed by September, the following needs to happen by project:
+In order to get things completed by September, the following needs to happen under each topic
 
 + MSE OM paper (Submitted)
-+ Cross Validation/hind-casting Paper case studies:
+
++ **Cross Validation/hind-casting**
   + ASPM Runs from SS (Rishi TBD by next week 02/20/20)
   + JABBA and JABBA SELECT RUNS (Henning by Feb 22, 2020)
     + Laurie to run the 4 types of models with hind-casting procedures (Cluster week of Feb 24th).
