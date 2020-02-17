@@ -8,24 +8,18 @@
 
 1: [Review](https://github.com/laurieKell/xval/wiki/Review)
 
-2: [Grids](https://github.com/laurieKell/smarter/)
+2: [Cross-validation: Case Study](https://github.com/laurieKell/Crossvalidation-1)
 
-3: [Cross-validation: Case Study](https://github.com/laurieKell/Crossvalidation-1)
+3: [Cross-validation: Simulation](Simulation)
 
-4: [Cross-validation: Simulation](https://github.com/laurieKell/xval/wiki/Simulation)
+4: [Grids](https://github.com/laurieKell/smarter/)
 
 # Data 
 
-[Data](https://github.com/laurieKell/xval/wiki/data)
+These are on oneDrive
 
 # Methods 
 
-[R Code](http://www.flr-project.org)
-
-[Vignettes](https://github.com/laurieKell/xval/wiki/vignettes)
+[R Code](https://github.com/laurieKell/xvl/)
 
 # Achievements
-
-[Outputs](https://github.com/laurieKell/xval/wiki/Outputs)
-
-[Outcomes](https://github.com/laurieKell/xval/wiki/Outcomes)
