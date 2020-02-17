@@ -1,8 +1,8 @@
 In order to get things completed by September, the following needs to happen under each topic
 
-+ **MSE OM paper** (Rishi)
+## MSE OM paper (Rishi)
 
-    Submitted
+Submitted
 
 + **Cross Validation/hind-casting** (Laurie)
   + ASPM Runs from SS (Rishi TBD by next week 02/20/20)
