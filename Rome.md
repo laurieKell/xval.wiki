@@ -27,18 +27,27 @@ For Indian Ocean, Atlantic Ocean and Eastern Pacific, Yellowfin and Bigeye stock
 
 ## Simulation study (Toshi) 
 
-+ Set up simulation and compare results from simulated data with ASPM and SAM; 
-+ Evalaute how easy it maybe to use JABBA wth simulated data; 
-+ examine results of hindcast; and describe why mis-specification may occur. 
++ Workplan
+  + Set up simulation and compare results from simulated data with ASPM and SAM; 
+  + Evalaute how easy it maybe to use JABBA wth simulated data; 
+  + Examine results of hindcast; and describe why mis-specification may occur. 
 
 + Analysis
   Completed by April 2020
 
-+ Writeup in May 2020.
++ Writeup 
+  By May 2020.
 
 ## Grid design paper (Laurie) 
 
-has set up Alb grid and production fn or process error driven; Iago to randomly assess a set of runs that can be attributed to process errro driven or prod function driven, and see wht Control rule works. In general process error driven OMS would work better with an emperical rule and production fn driven by broken stock model rule; writeup by June/July 2020 (for TCMP in IOTC).
++ Outline
+  + Alb OM grid conditioned using SS3
+  + Summarised for production functions and process error
+  + Develop OEM
+  + Agree model free and model based MPs
+  + Run MPs for all OMs using an MP tuning grid
+
++ writeup by June/July 2020 (for TCMP in IOTC).
 
 ### Skype calls every 2 weeks to discuss progress:
 
