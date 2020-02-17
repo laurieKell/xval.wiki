@@ -1,6 +1,7 @@
 In order to get things completed by September, the following needs to happen under each topic
 
 + **MSE OM paper** (Rishi)
+
     Submitted
 
 + **Cross Validation/hind-casting**
