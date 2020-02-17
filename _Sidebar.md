@@ -4,7 +4,7 @@
 
 ## Papers
 
-1: [Review](https://github.com/laurieKell/xval/wiki/Review)
+1: [Review](review)
 
 2: [Cross-validation: Case Study](https://github.com/laurieKell/Crossvalidation-1)
 
