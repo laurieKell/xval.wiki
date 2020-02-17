@@ -49,7 +49,7 @@ For Indian Ocean, Atlantic Ocean and Eastern Pacific, Yellowfin and Bigeye stock
 
 + writeup by June/July 2020 (for TCMP in IOTC).
 
-### Skype calls every 2 weeks to discuss progress:
+## Skype calls every 2 weeks to discuss progress:
 
 + Feb 27th, call 1
 + Mar 12th call 2
