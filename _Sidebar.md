@@ -1,8 +1,10 @@
+# Work Plan
+
+ [Rome](https://github.com/laurieKell/xval/wiki/Rome)
+
 # Reports
 
  [Tokyo](https://github.com/laurieKell/xval/blob/master/manuscripts/report1.pdf)
-
- [Rome](https://github.com/laurieKell/xval/wiki/Rome)
 
 # Papers
 
