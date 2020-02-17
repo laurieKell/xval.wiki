@@ -1,12 +1,8 @@
-# Work Plan
+## Work Plan
 
  [Rome](https://github.com/laurieKell/xval/wiki/Rome)
 
-# Reports
-
- [Tokyo](https://github.com/laurieKell/xval/blob/master/manuscripts/report1.pdf)
-
-# Papers
+## Papers
 
 1: [Review](https://github.com/laurieKell/xval/wiki/Review)
 
@@ -16,12 +12,16 @@
 
 4: [Grids](https://github.com/laurieKell/smarter/)
 
-# Data 
+### Data 
 
 These are on oneDrive
 
-# Methods 
+## Methods 
 
 [R Code](https://github.com/laurieKell/xvl/)
+
+## Reports
+
+ [Tokyo](https://github.com/laurieKell/xval/blob/master/manuscripts/report1.pdf)
 
 ## Publications
