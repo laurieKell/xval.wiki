@@ -10,7 +10,7 @@
 
 2: [Grids](https://github.com/laurieKell/xval/wiki/Grid)
 
-3: [Cross-validation: Case Study](https://github.com/laurieKell/xval/wiki/CaseStudy)
+3: [Cross-validation: Case Study](https://github.com/laurieKell/Crossvalidation-1)
 
 4: [Cross-validation: Simulation](https://github.com/laurieKell/xval/wiki/Simulation)
 
