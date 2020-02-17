@@ -8,7 +8,7 @@
 
 1: [Review](https://github.com/laurieKell/xval/wiki/Review)
 
-2: [Grids](https://github.com/laurieKell/xval/wiki/Grid)
+2: [Grids](https://github.com/laurieKell/smarter/)
 
 3: [Cross-validation: Case Study](https://github.com/laurieKell/Crossvalidation-1)
 
