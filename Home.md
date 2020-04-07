@@ -13,13 +13,22 @@ The range of OM’s examined across tRFMOs were primarily based on the assessmen
 
 MSE's often use assessment models with complex structural uncertainty designs examining multi-way interactions. The paper examines different approaches to evaluate multi-way interactions and optimize grid design to capture the uncertainty in the system being modeled. The objective is not to make a perfect assessment model, but rather to capture the true dynamics of the system that encapsulates the underlying uncertainty so a reference set along with a robustness set of models could be examined to optimize a control rule that could be empirical or model based in nature.
 
-## [Cross-validation I:](CaseStudy) Validation of Stock Assessment Models and Operating Models Conditioned on Stock Assessment Datasets
++ For Indian Ocean albacore, 1440 OMs have been conditioned using SS3 by fixing parameters that can not be estimated from the data (e.g. M, h, selection pattern,weigths,...) 
++ The intention is to run an MP based on a biomass dynamic assessment model (SPiCT or JABBA) and perform a hindcast MSE. The MSE will start in 2000 and then the MP will use a hockey stick HCR to project forward to 20015.
++ A benefit of running a hindcast MSE is that it is easier for stakeholders and policy makers to see the benefits of adopting an MP; it also means that fewer Monte Carlo simulations need to be run as we just use the recruitment deviates and the CPUE deviates from the SS assessment. This means it is practical to run an MP with a Bayesian stock assessment.
++ To chose the indices for use in the MP we perform a hindcast, since if MASE>1 then an index is not a good index of abundance.
++ There are two main objectives for tuna stocks, to keep the stock in the green quadrant of the Kobe phase plot, i.e. to ensure that $F<F_{MSY}$ and $B>B_{MSY}$ and that B/SSB remains above $B_{lim}$ with a high probability. Therefore the values of $F_{target}$ and $B_{trigger}$ in the MP will be tuned to meet these objectives.
++ To ensure that the MSY and conservation objectives are met the MP will generate average yields less than $MSY$, since F is likely to be set below $F_{MSY}$ by the MP due to uncertainty. If uncertainty is reduced then yields could be increased, i.e. there is an economic reward for reducing uncertainty. We can therefore identify the Value-of-Information by looking at the results for each OM. If there should only be a 5\% chance of $B$ falling below $B_{lim}$ then we identify those 5\% and remove them from the set of OMs and rerun the MP.  The increase in yield is the VoI and the characteristics of the 5\% OMs is the form of uncertainty that matters. 
++ What is the common characteristic of the 5\%, is in h, M, ... or the shape of the Production Function or the nature of the time series?
+
+
+## [Cross-validation I:](CaseStudy) Validation of Stock Assessment Models, Indian Ocean Yellowfin Case Study
 
 The provision of fisheries management advice requires fitting a model to data to assess stock status, predicting  the response of the stock to management, and checking that predictions are consistent with reality. The accuracy and precision of predictions depend on the quality of the model, the information in the data and the prediction horizon (i.e. how far ahead we wish to predict). Often small tweaks to the input data or assumptions, however, can result in substantial differences to advice (Collete, 2017). 
 
 For models to be valid they must satisfy four prerequisites (Hodge, et al., 1992), the situation must be observable and measurable, exhibit constancy of structure in time, exhibit constancy across variations in conditions not specified in the model and it must be possible to collect ample data. Validation therefore examines if a model should be modified or extended, and is complementary to model selection and hypothesis testing. Model selection searches for the most suitable model within a family, whilst hypothesis testing examines if the model structure can be reduced. 
 
-The aim of this study therefore is to develop a validation procedures for stock assessment model and scenarios that comprise alternative model structures and datasets. We do this for case studies based on tropical tuna for contrasting assessment methods, i.e. SS, SS-ASPM, Jabba-select and Jabba. Four different procedures were ran i.e.
+The aim of this study therefore is to develop a validation procedures for stock assessment model and scenarios that comprise alternative model structures and datasets. We do this for case studies based on tropical tuna for contrasting assessment methods, i.e. SS, SS-ASPM, and Jabba. Four different procedures were ran i.e.
 
   + Retrospective analysis for model outputs
   + Hindcast for observations, peeling back 1 year at a time for all time series
