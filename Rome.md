@@ -29,7 +29,7 @@ For Indian Ocean, Atlantic Ocean and Eastern Pacific, Yellowfin and Bigeye stock
 
 + Workplan
   + Set up simulation and compare results from simulated data with ASPM and SAM; 
-  + Evalaute how easy it maybe to use JABBA wth simulated data; 
+  + Evaluate how easy it maybe to use JABBA wth simulated data; 
   + Examine results of hindcast; and describe why mis-specification may occur. 
 
 + Analysis
