@@ -11,6 +11,8 @@ The range of OM’s examined across tRFMOs were primarily based on the assessmen
 
 ## [Optimal Grid](Grid) Design in Operating Models: Work Smarter, Not Harder.
 
+[manuscript](https://www.overleaf.com/read/xtcgqysyvkfr)
+
 MSE's often use assessment models with complex structural uncertainty designs examining multi-way interactions. The paper examines different approaches to evaluate multi-way interactions and optimize grid design to capture the uncertainty in the system being modeled. The objective is not to make a perfect assessment model, but rather to capture the true dynamics of the system that encapsulates the underlying uncertainty so a reference set along with a robustness set of models could be examined to optimize a control rule that could be empirical or model based in nature.
 
 + For Indian Ocean albacore, 1440 OMs have been conditioned using SS3 by fixing parameters that can not be estimated from the data (e.g. M, h, selection pattern,weigths,...) 
