@@ -26,6 +26,8 @@ MSE's often use assessment models with complex structural uncertainty designs ex
 
 ## [Cross-validation I:](CaseStudy) Validation of Stock Assessment Models, Indian Ocean Yellowfin Case Study
 
+[manuscript](https://www.overleaf.com/read/xtcgqysyvkfr)
+
 The provision of fisheries management advice requires fitting a model to data to assess stock status, predicting  the response of the stock to management, and checking that predictions are consistent with reality. The accuracy and precision of predictions depend on the quality of the model, the information in the data and the prediction horizon (i.e. how far ahead we wish to predict). Often small tweaks to the input data or assumptions, however, can result in substantial differences to advice (Collete, 2017). 
 
 For models to be valid they must satisfy four prerequisites (Hodge, et al., 1992), the situation must be observable and measurable, exhibit constancy of structure in time, exhibit constancy across variations in conditions not specified in the model and it must be possible to collect ample data. Validation therefore examines if a model should be modified or extended, and is complementary to model selection and hypothesis testing. Model selection searches for the most suitable model within a family, whilst hypothesis testing examines if the model structure can be reduced. 
@@ -48,3 +50,7 @@ James S. Hodges and James A. Dewar. 1992. Is it you or your model talking? A fra
 ## [Cross-validation II:](Simulation) Simulation
 
 The paper aims at evaluating performance by Xval approaches (e.g. JK and HC) for selecting stock assessment models with different data and complexity through simulation. The rationale is that these approaches can be used for situations where  standard model selection criteria cannot be applied. Age-structured models conditioned on XXXX data were used for generating simulation data to fit several stock assessment models such as surplus production models, delay-difference models, statistical catch-at-age models (and stock synthesis models). The models were then compared by Jack-knifed or hindcasted metrics against observed abundance indices, mean weight of catch etc. Simulation results showed that the Xval approaches work well for enhancing contrast in fitting and predictability among stock assessment models. Results can be used for conditioning and screening of operating models used in the management strategy evaluation.
+
+## [Surplus Production](SP)
+
+[manuscript](https://www.overleaf.com/read/xtcgqysyvkfr)
